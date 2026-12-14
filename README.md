@@ -39,6 +39,41 @@ I like building things, solving problems, experimenting with new technologies, a
 - 🔭 Currently building **Full-Stack & AI-powered projects**
 - 💻 Practicing **DSA & problem solving**
 - 🌱 Learning more about **AI, automation & scalable applications**
+<div align="center">
+
+# Hey, I'm CHIDANAND 👋
+
+<a href="https://github.com/ChidanandB16">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Problem+Solver;Builder;ISE+Student" alt="Typing animation" />
+</a>
+
+<p>
+  <a href="https://github.com/ChidanandB16">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/chidanand-b-78a537308">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:chidanandb16@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm an **Information Science & Engineering student** who enjoys turning ideas into real, working applications.
+
+I like building things, solving problems, experimenting with new technologies, and constantly improving my development skills.
+
+- 🔭 Currently building **Full-Stack & AI-powered projects**
+- 💻 Practicing **DSA & problem solving**
+- 🌱 Learning more about **AI, automation & scalable applications**
 - 🚀 Interested in **Full-Stack Development & Software Engineering**
 - ⚡ I learn best by **building real projects**
 
