@@ -19,6 +19,11 @@
   </a>
 </p>
 
+**Languages:** Java, TypeScript, Python, JavaScript  
+**AI/ML:** TensorFlow, Keras, CNN image classification, Grad-CAM  
+**Web:** React, Next.js, Node/Express, MongoDB  
+**Deploy:** Vercel, Railway
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
 
 </div>
